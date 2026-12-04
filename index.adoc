@@ -33,6 +33,7 @@ image:emb2010.jpg[Лого кафедры,40,40,link=https://mgri-university.git
 * https://mgri-university.github.io/reggeo/okafedre.html[О кафедре]
 * https://mgri-university.github.io/reggeo/references.html[Полезные ссылки]
 * https://mgri-university.github.io/reggeo/posobia.html[Учебники и учебные пособия]
+* https://mgri-university.github.io/reggeo/literatura.html[Дополнительная литература]
 
 '''
 

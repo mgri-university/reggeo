@@ -1,0 +1,36 @@
+= Учебники и учебные пособия
+:toc: left
+:toc-title: Содержание
+:toclevels: 2
+:imagesdir: images
+:favicon: images/emb2010_fav.jpg
+:icons: font
+:sectanchors:
+:sectlinks:
+
+image:emb2010.jpg[Лого кафедры,40,40,link=https://mgri-university.github.io/reggeo/index.html] *Дополнительная литература*
+
+// Хлебные крошки
+https://mgri-university.github.io/reggeo/index.html[🏠 Главная] / Дополнительная литература
+
+'''
+
+== К курсам Региональная геология, Геотектоника и геодинамика, Историческая геология, формационный анализ и другим.
+
+[%autowidth, cols="^1,2,^1", options="header"]
+|===
+|№ |Название |Ссылка
+
+|1
+|Геология и полезные ископаемые России. В шести томах. Том 1. Запад России и Урал. Книга 1. Запад России.
+|https://www.geokniga.org/bookfiles/geokniga-geologiya-i-poleznye-iskopaemye-rossii-v-shesti-tomah-t-1-kn1.pdf[Скачать]
+
+|===
+
+'''
+
+https://mgri-university.github.io/reggeo/index.html[← На главную страницу]
+
+'''
+
+_Почта для связи:_ samohvalovsa@mgri.ru
