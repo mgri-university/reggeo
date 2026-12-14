@@ -24,6 +24,7 @@ https://mgri-university.github.io/reggeo/index.html[🏠 Главная] / До�
 * xref:literatura-2-4.adoc[2.4. Урало-Монгольский пояс]
 * xref:literatura-2-5.adoc[2.5. Тихоокеанский пояс]
 * xref:literatura-2-6.adoc[2.6. Средиземноморский пояс]
+* xref:literatura-novaya.adoc[Литература новее 2000 года]
 
 '''
 
